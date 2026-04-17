@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --priority-color: rgb(157, 20, 20);
+    --status-color: rgb(157, 20, 20);
+    --status-color-background: rgba(157, 20, 20, 0.067);
+}
+
+.card-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 480px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    border-left: 0.25rem solid var(--priority-color);
+    border-radius: 0.375rem;
+    height: fit-content;
+    padding: 1.25rem;
+    box-shadow: 3px 3px 10px 3px #dddddd;
+}
+
+.todo-description {
+    color: #595959;
+    line-height: 1.5;
+}
+
+.hide-description {
+    display: none;
+}
+
+.checkbox-title-container {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.row--1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    order: 1;
+}
+
+.row--2 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    order: 2;
+}
+
+.row--3 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    order: 3;
+}
+
+.btn--edit {
+    background-color: transparent;
+    border: none;
+}
+
+.btn--delete {
+    background-color: transparent;
+    border: none;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+}
+
+.tags__container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tags__container li {
+    list-style: none;
+    padding: 5px 10px;
+    text-transform: capitalize;
+    background-color: rgba(210, 105, 30, 0.273);
+    border-radius: 6px;
+}
+
+.priority-status__container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.complete {
+    text-decoration: line-through;
+}
+
+#status {
+    border: 2px solid var(--status-color);
+    background-color: var(--status-color-background);
+    border-radius: 6px;
+    padding: 3px 8px;
+}
+
+:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+    border-radius: 4px;
+}

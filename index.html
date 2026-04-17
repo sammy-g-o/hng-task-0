@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Card </title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./index.js" defer></script>
+</head>
+
+<body>
+    <article data-testid="test-todo-card" class="card-container">
+        <div class="wrapper">
+            <div class="row--2">
+                <div class="checkbox-title-container">
+                    <div>
+                        <!-- checkbox -->
+                        <input type="checkbox" name="checkbox" id="complete-toggle"
+                            data-testid="test-todo-complete-toggle" aria-label="mark task complete">
+                    </div>
+                    <div>
+                        <!-- title -->
+                        <h3 data-testid="test-todo-title" class="todo-title">Finish Design System Component</h3>
+                        <p data-testid="test-todo-description" class="todo-description">Review the typography and color
+                            tokens to ensure
+                            accessibility compliance</p>
+                    </div>
+                </div>
+                <div>
+                    <!-- tags -->
+                    <ul role="list" data-testid="test-todo-tags" class="tags__container">
+                        <li>work</li>
+                        <li>urgent</li>
+                        <li>design</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row--1">
+                <div class="priority-status__container">
+                    <div id="status" data-testid="test-todo-status">In Progress</div>
+                    <div id="priority" data-testid="test-todo-priority">High</div>
+                </div>
+                <div class="actions">
+                    <button class="btn--edit" type="button" aria-label="Edit task" data-testid="test-todo-edit-button">
+                        <svg viewBox="-0.415 -0.415 20 20" xmlns="http://www.w3.org/2000/svg" id="edit" height="20"
+                            width="20">
+                            <desc>
+                                Pencil 1 Streamline Icon: https://streamlinehq.com
+                            </desc>
+                            <path
+                                d="M5.564092500000001 17.55892125 0.39937500000000004 18.770625000000003l1.21170375 -5.163918750000001L14.348745000000001 0.8674425000000001a1.5975000000000001 1.5975000000000001 0 0 1 2.2596637500000005 0l1.6949475 1.69414875a1.5975000000000001 1.5975000000000001 0 0 1 0 2.2596637500000005Z"
+                                fill="none" stroke="#191919" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="0.83"></path>
+                            <path d="m17.740237500000003 5.387568750000001 -3.9562087500000005 -3.9554100000000005"
+                                fill="none" stroke="#191919" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="0.83"></path>
+                            <path d="m16.600421250000004 6.527385000000001 -3.94662375 -3.9657937500000005" fill="none"
+                                stroke="#191919" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.83">
+                            </path>
+                            <path d="m5.7653775000000005 17.35923375 -3.9538125000000006 -3.9538125000000006"
+                                fill="none" stroke="#191919" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="0.83"></path>
+                        </svg>
+                    </button>
+                    <button class="btn--delete" type="button" aria-label="delete task"
+                        data-testid="test-todo-delete-button"><svg viewBox="-0.415 -0.415 20 20"
+                            xmlns="http://www.w3.org/2000/svg" id="delete-task" height="20" width="20">
+                            <desc>
+                                Bin 1 Streamline Icon: https://streamlinehq.com
+                            </desc>
+                            <path
+                                d="m16.77375 3.5943750000000003 -1.4473350000000003 13.745688750000001A1.5975000000000001 1.5975000000000001 0 0 1 13.7385 18.770625000000003H5.431500000000001a1.5975000000000001 1.5975000000000001 0 0 1 -1.5887137500000001 -1.43056125L2.39625 3.5943750000000003"
+                                fill="none" stroke="#e92124" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="0.83"></path>
+                            <path d="m0.39937500000000004 3.5943750000000003 18.371250000000003 0" fill="none"
+                                stroke="#e92124" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.83">
+                            </path>
+                            <path
+                                d="M5.9906250000000005 3.5943750000000003v-2.39625a0.7987500000000001 0.7987500000000001 0 0 1 0.7987500000000001 -0.7987500000000001h5.5912500000000005a0.7987500000000001 0.7987500000000001 0 0 1 0.7987500000000001 0.7987500000000001v2.39625"
+                                fill="none" stroke="#e92124" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="0.83"></path>
+                            <path d="m9.585 7.188750000000001 0 8.386875" fill="none" stroke="#e92124"
+                                stroke-linecap="round" stroke-linejoin="round" stroke-width="0.83"></path>
+                            <path d="M13.179375 7.188750000000001 12.780000000000001 15.575625000000002" fill="none"
+                                stroke="#e92124" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.83">
+                            </path>
+                            <path d="M5.9906250000000005 7.188750000000001 6.390000000000001 15.575625000000002"
+                                fill="none" stroke="#e92124" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="0.83"></path>
+                        </svg></button>
+                </div>
+            </div>
+            <div class="row--3">
+                <div id="due_date">
+                    Due <time datetime="2026-04-18" data-testid="test-todo-due-date"> April 18th, 2026</time>
+                </div>
+                <div id="days_left" data-testid="test-todo-time-remaining" aria-live="polite"></div>
+            </div>
+        </div>
+    </article>
+</body>
+
+</html>
